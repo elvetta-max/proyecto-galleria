@@ -1,0 +1,38 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.roundSpace {
+    margin: 20px 0;
+}
+.favoritos,
+.listaImagnesDePagina,
+.categorias {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.favoritos>*,
+.listaImagnesDePagina>*,
+.categorias>* {
+    width: 24%;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagenContainer>* {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.pagination>* {
+    display: inline-block;
+}
