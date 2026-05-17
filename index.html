@@ -10,213 +10,56 @@
 
 <body>
 
-    <header class="roundSpace">
-        <input type="text" placeholder="Busca una imagen">
-        <button id="buscar">Buscar</button>
-
-
+    <header id="mainHeader">
+        <div>
+            <input type="text" id="searchInput" placeholder="Busca una imagen">
+            <button id="buscar">Buscar</button>
+            <button id="favButton">Favoritos</button>
+        </div>
     </header>
 
     <main>
-        <h1>Galleria de imagenes</h1>
+        <h1>Wallpaper 4k</h1>
 
-        <h2 class="roundSpace">Categorias</h2>
-        <section id="categorias" class="categorias">
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 1</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 2</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 3</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 4</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 5</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 6</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 7</h2>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-                <h2>Categoria 8</h2>
-            </article>
-
+        <section id="categorySection">
+            <h2>Categorias</h2>
+            <div id="categorias" class="categorias"></div>
         </section>
 
-        <h2 class="roundSpace">Lista imagenes por categoria</h2>
-        <section>
-            <input id="portrait" type="checkbox"><label for="portrait">Vista portrait</label>
-            <div class="listaImagnesDePagina">
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
-                <article>
-                    <div class="imagenContainer">
-                        <img src="assets/1.jpg" alt="imagen">
-                    </div>
-                </article>
+        <section id="imageListSection">
+
+            <h2 id="categoryTitle"></h2>
+
+            <button id="backHome">Show Categories</button>
+
+            <div id="portraitFilter">
+                <input id="portrait" type="checkbox">
+                <label for="portrait">Vista portrait</label>
+            </div>
+
+            <div id="categoryImageList" class="listaImagnesDePagina">
+
+            </div>
+
+            <div id="pagination">
+                <button id="prevPage">Previous</button>
+                <span id="pageNumber">1</span>
+                <button id="nextPage">Next</button>
             </div>
 
         </section>
 
-        <div id="pagination roundSpace">
-            <button >previous</button>
-            <p >Pagina</p>
-            <button >next</button>
-        </div>
+        <section id="favSection">
+
+            <h2>Favs</h2>
+
+            <div class="favoritos" ">
+            </div>
 
         </section>
-
-        <h2 class="roundSpace">Favoritos</h2>
-
-        <section class="favoritos">
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-            <article>
-                <div class="imagenContainer">
-                    <img src="assets/1.jpg" alt="imagen">
-                </div>
-            </article>
-        </section>
-
-
     </main>
-    <script src="js/script.js"> </script>
+
+    <script src=" js/script.js"></script>
 </body>
 
 </html>
